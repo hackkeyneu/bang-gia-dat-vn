@@ -29,3 +29,6 @@ Ngày tải: 2026-12-14. Chỉ lấy từ nguồn Nhà nước. Tệp không đ�
 - HTTPS đã xác minh TLS. PDF 46226808 byte, 177/177 trang trích được chữ. Bìa ghi sửa đổi NQ 23/2025, trang cuối là Bảng giá số 10 (khu công nghiệp, cụm công nghiệp). Chưa đối chiếu từng mức giá.
 - SHA-256: 531ed86e918046768250b3dcfafda51e4a14221725147167340dfd2f3dffb767
 - Đính chính mô tả trên: trang đầu phần 3 Công báo là PL 76 xã Ia Krêl, cũng là đầu phần 2. Vẫn thiếu phụ lục gốc NQ 23/2025.
+
+## Rà soát 2026-12-17 (lượt 2)
+- congbao.gialai.gov.vn: đường dẫn VanBanQPPL trả 404 (Domino design note), chưa lấy được danh sách. Tìm kiếm web chỉ gợi ý tệp 232025_signed.pdf (Công báo số 191+192 ngày 29/12/2025) chưa có URL trực tiếp. Vẫn thiếu phụ lục gốc NQ 23/2025.

@@ -113,3 +113,7 @@ xa-yen-na-thuoc-huyen-tuong-duong-cu <- https://datafiles.nghean.gov.vn/nan-ubnd
 - [NQ35-2025-Quy-Hop.pdf](NQ35-2025-Quy-Hop.pdf) · [Trang công bố](https://quyhop.nghean.gov.vn/van-ban-quy-pham-phap-luat/nghi-quyet-quy-dinh-bang-gia-dat-cac-phuong-xa-tren-dia-ban-tinh-nghe-an-1035798) · [PDF gốc](https://datafiles.nghean.gov.vn/nan-ubnd/2940/quantritintuc20267/4959c777241548d7a12efbbe901b115b_20251231041740079.pdf). Đã xác thực TLS, 4.109.312 byte, 11 trang. Lớp chữ OCR có lỗi, cần đối chiếu hình quét khi trích số liệu.
 - Trang 1–4 là NQ 35/2025/NQ-HĐND, trang 5–10 là PL 131 về đất nông nghiệp đến STT 130, trang 11 là PL 132 về các khu công nghiệp trong Khu kinh tế Đông Nam đến STT 12. Tệp không kèm PL 01–130.
 - SHA-256 952A5E33BEAB0FAA2A57725EAA2CBF7802C279D4E23FAEF0CED56E4BD11A0324
+
+## Rà soát 2026-12-17 (lượt 2)
+- Quét cổng tỉnh nghean.gov.vn/bang-gia-dat-nam-2026 (ID bài 993030-993110): chỉ có đúng các xã đã lưu (Thanh Chương, Tân Kỳ,...), không có bài mới. ID không tồn tại trả về trang danh sách. Cổng tỉnh không có thêm phụ lục.
+- Tìm kiếm web không ra URL PDF mới. Vẫn thiếu khoảng 88 phụ lục xã/phường trong PL 01-130.
