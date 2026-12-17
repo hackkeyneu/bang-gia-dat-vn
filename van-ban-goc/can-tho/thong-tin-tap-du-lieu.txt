@@ -1,0 +1,65 @@
+# Thông tin chi tiết tập dữ liệu
+---
+ID: '1761'
+Tên: 'Bảng giá đất'
+Mô Tả: 'Bảng giá đất'
+Giấy Phép: 'Sở Tài Nguyên và Môi trường'
+Tác Giả: 'Chi cục Quản lý đất đai'
+Ngày Xuất Bản: '1768016234377'
+Ngày Cập Nhật Gần Nhất: '2026-01-10 10:37:16'
+Tài Nguyên:
+  -
+    Tài Nguyên ID: '1186'
+    Tên Tài Nguyên: '59-2025_QĐ_sua doi Bang gia dat 30.12.25.pdf'
+    Fomart: 'PDF'
+    Size: '1020.6 KB'
+  -
+    Tài Nguyên ID: '1187'
+    Tên Tài Nguyên: '41-2025-NQ bảng giá đất. 31.12.25 p.hành.pdf'
+    Fomart: 'PDF'
+    Size: '589.63 KB'
+  -
+    Tài Nguyên ID: '1188'
+    Tên Tài Nguyên: 'Phu luc I. Giá đất trồng cây hằng năm.pdf'
+    Fomart: 'PDF'
+    Size: '423.23 KB'
+  -
+    Tài Nguyên ID: '1189'
+    Tên Tài Nguyên: 'Phu luc II. Giá đất trồng cây lâu năm.pdf'
+    Fomart: 'PDF'
+    Size: '420.27 KB'
+  -
+    Tài Nguyên ID: '1190'
+    Tên Tài Nguyên: 'Phu luc III.  Giá đất làm muối.pdf'
+    Fomart: 'PDF'
+    Size: '358.21 KB'
+  -
+    Tài Nguyên ID: '1191'
+    Tên Tài Nguyên: 'Phu luc IV. Giá đất ở tại nông thôn.pdf'
+    Fomart: 'PDF'
+    Size: '1.54 MB'
+  -
+    Tài Nguyên ID: '1192'
+    Tên Tài Nguyên: 'Phu luc IX. Giá đất khu công nghệ cao HG.pdf'
+    Fomart: 'PDF'
+    Size: '386.99 KB'
+  -
+    Tài Nguyên ID: '1193'
+    Tên Tài Nguyên: 'Phu luc V. Giá đất ở tại đô thị.pdf'
+    Fomart: 'PDF'
+    Size: '1.65 MB'
+  -
+    Tài Nguyên ID: '1194'
+    Tên Tài Nguyên: 'Phu luc VI. Giá đất khu công nghiệp  -  cụm công nghiệp.pdf'
+    Fomart: 'PDF'
+    Size: '408.82 KB'
+  -
+    Tài Nguyên ID: '1195'
+    Tên Tài Nguyên: 'Phu luc VII. Giá đất thương mại, dịch vụ.pdf'
+    Fomart: 'PDF'
+    Size: '2.64 MB'
+  -
+    Tài Nguyên ID: '1196'
+    Tên Tài Nguyên: 'Phu luc VIII. Giá đất cơ sở sản xuất phi nông nghiệp.pdf'
+    Fomart: 'PDF'
+    Size: '2.64 MB'
